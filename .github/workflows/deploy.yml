@@ -2,6 +2,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,6 +34,9 @@ jobs:
           python3 scripts/test-repository-hygiene.py
       - name: Validate Atlas data and runtime contracts
         run: |
+          node scripts/test-correlation-intelligence.mjs
+          node scripts/test-v2-workspace.mjs
+          node scripts/test-v2-intelligence.mjs
           python3 validate_atlas.py
           python3 scripts/test-atlas-health-contract.py
           python3 scripts/test-atlas-payload-contract.py
@@ -63,6 +68,7 @@ jobs:
           python3 scripts/test-release07-intake-source-depth.py
           python3 scripts/test-release07-triangle-testimony.py
   deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate
     environment:
       name: github-pages
