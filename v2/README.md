@@ -8,3 +8,5 @@ Run `node scripts/test-correlation-intelligence.mjs` and `node scripts/test-v2-w
 V2.1 adds an exact feature explorer, interval-based broad proximity screen, interactive case network, contradiction ledger and seven W-72 intake summaries. Run `node scripts/test-v2-intelligence.mjs` in addition to the V2 and strict-screen tests. Source-reference links do not prove shared identity or independence; intake is not case admission.
 
 V2.2 visual refinement inherits the V1 Obsidian tokens and fonts, compact five-mode shell, nine preserved routes, data-derived temporal signal, provenance-labelled archive thumbnails and source-page links, network constellation and structured conflict comparison. The original full Atlas remains embedded and independently accessible; no original data or assets were modified. The Research mode currently exposes acquisition tools only. Browser QA remains required before publication.
+
+V2.2.1: refined spacing and compact signal strips, scroll-safe chronology, nonoverlapping paginated relationship nodes with in-place evidence inspection, mobile case selection, reduced-motion-aware route transitions. Original Atlas is unchanged.
