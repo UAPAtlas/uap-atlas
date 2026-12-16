@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {filterCases,acquisitionQueue,candidateLeads} from "../v2/model.mjs";
+const data=JSON.parse(fs.readFileSync(new URL("../atlas-data.json",import.meta.url)));
+const cases=data.cases;
+assert.equal(filterCases(cases).length,cases.length);
+assert.ok(filterCases(cases,{query:"BF-2026-TR-01"}).some(c=>c.id==="BF-2026-TR-01"));
+assert.ok(filterCases(cases,{shape:"triangle"}).every(c=>c.phenomena.shapes.includes("triangle")));
+assert.equal(filterCases(cases,{query:"__NO_SUCH_CASE__"}).length,0);
+assert.ok(acquisitionQueue(cases).every(c=>c.gap&&c.id));
+assert.ok(candidateLeads.every(l=>!l.caseId||cases.some(c=>c.id===l.caseId)));
+console.log("V2 model checks passed");

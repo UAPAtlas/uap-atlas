@@ -1,0 +1,7 @@
+# V2.1 research intake and validation — 2026-12-15
+
+Re-read seven released Navy/FAA documents in the supplied archive (document IDs and section/page locators in v2/intake.mjs). Private Drive URLs and files are not published. This is a proposed intake, not seven admitted events; reports may contain multiple contacts or overlapping references. No independently verified native radar or optical files were provided. In D268, the pilot assessed a likely UAS, not an exotic object. D001 header date and subsequent references to 23 and 25 November are unresolved. Compare to existing 2015 Atlantic series before admission.
+
+Registry snapshot: 163 dossiers; 330 source-record rows; 444 typed case links (existing editorial relationships and shared exact URL/hash references; not independent confirmations); 8 shared reference keys; 53 repeated exact feature groups; 15 source conflicts / interpretive tensions; 33 eligible for broad screening, 0 possible pairs at 7 days / 250 km lower-bound distance. Broad matching uses possible date intervals (day/month labels widened for time-zone uncertainty) and event point uncertainty radii; excludes representative centroids, orbital geometry, series and redacted/conflicting dates. Neither broad nor strict matches establish common identity.
+
+No original Atlas case data modified. External civilian bulk integration and full browser/CI deployment remain separate tasks.

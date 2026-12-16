@@ -2,17 +2,20 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    # Playwright 1.58 supports Ubuntu 24.04; latest now resolves to 26.04.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
@@ -32,6 +35,9 @@ jobs:
           python3 scripts/test-repository-hygiene.py
       - name: Validate Atlas data and runtime contracts
         run: |
+          node scripts/test-correlation-intelligence.mjs
+          node scripts/test-v2-workspace.mjs
+          node scripts/test-v2-intelligence.mjs
           python3 validate_atlas.py
           python3 scripts/test-atlas-health-contract.py
           python3 scripts/test-atlas-payload-contract.py
@@ -62,7 +68,20 @@ jobs:
           python3 scripts/test-release06-followup-tranche.py
           python3 scripts/test-release07-intake-source-depth.py
           python3 scripts/test-release07-triangle-testimony.py
+      - name: V2 real browser checks
+        run: |
+          python3 -m pip install playwright==1.58.0
+          python3 -m playwright install --with-deps chromium
+          python3 scripts/test-v2-browser.py
+      - name: Upload V2 browser screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v2-browser-screenshots
+          path: qa/v2-browser/
+          if-no-files-found: ignore
   deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate
     environment:
       name: github-pages
