@@ -82,8 +82,9 @@ def main():
     args.folder.mkdir(parents=True,exist_ok=True)
     with ThreadPoolExecutor(max_workers=3) as pool: results=list(pool.map(lambda name:obtain(name,args.folder,args.download),HASHES))
     meta=[r[0] for r in results]; weak=[x for r in results for x in r[1]]; controls=[x for r in results for x in r[2]]
-    summary={"files":meta,"verified_files":sum(x["status"]=="verified" for x in meta),"ftw_complete":all(x["status"]=="verified" for x in meta if x["file"].startswith("FTW")),"screen":candidates(weak),"qaz_control_sample":controls,"claim":"No independently established common object or extraordinary performance."}
+    summary={"files":meta,"verified_files":sum(x["status"]=="verified" for x in meta),"ftw_complete":all(x["status"]=="verified" for x in meta if x["file"].startswith("FTW")),"screen":candidates(weak) if all(x["status"]=="verified" and x.get("parse_errors")==0 for x in meta if x["file"].startswith("FTW")) else None,"qaz_control_sample":controls,"claim":"No independently established common object or extraordinary performance."}
     args.output.write_text(json.dumps(summary,indent=2)+"\n")
     print(json.dumps({k:summary[k] for k in ("verified_files","ftw_complete","claim")},indent=2))
-    print("screen target pairs:",summary["screen"]["target_window_total"])
+    print("screen target pairs:",summary["screen"]["target_window_total"] if summary["screen"] is not None else "NOT EVALUATED: incomplete or unparsed FTW files")
+    if args.download and summary["screen"] is None: raise SystemExit(2)
 if __name__=="__main__": main()
