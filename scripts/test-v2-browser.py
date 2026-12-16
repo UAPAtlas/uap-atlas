@@ -64,7 +64,7 @@ try:
                     page.get_by_role("button",name="Show all 53 patterns").click()
                     assert page.locator(".feature-summary").count()==53
                     page.get_by_role("button",name="Show fewer patterns").click()
-                    page.locator(".optional-research > summary").click()
+                    page.locator(".optional-research > summary").first.click()
                     assert page.locator(".optional-research[open]").count()==1
                 if route=="network":
                     page.locator(".network-diagram [data-node]").first.wait_for()
@@ -89,7 +89,7 @@ try:
                 if route=="conflicts":
                     assert page.locator(".comparison").count()==2
                 if route=="intake":
-                    assert page.locator(".intake-record").count()==7
+                    assert page.locator(".intake-record").count()==12
                 if width in (1440,390):
                     page.screenshot(path=str(out/f"{width}-{route}.png"),full_page=False,animations="disabled")
             assert not errors,(width,errors)
