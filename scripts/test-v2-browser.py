@@ -38,6 +38,9 @@ try:
                 assert page.locator(".mode-nav a").count()==3,route
                 assert page.locator("h1").count()==1,route
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"),(width,route,"horizontal overflow")
+                if width in (1440,390):
+                    page.evaluate("window.scrollTo(0,0)")
+                    page.screenshot(path=str(out/f"{width}-{route}-initial.png"),full_page=False,animations="disabled")
                 if route=="overview":
                     assert page.locator(".analysis-choice").count()==2
                     assert page.locator(".optional-research[open]").count()==0
@@ -57,12 +60,19 @@ try:
                     assert page.locator(".verification[open]").count()==1
                 if route=="correlation":
                     assert page.locator(".optional-research[open]").count()==0
+                    assert page.locator(".feature-summary").count()<=12
+                    page.get_by_role("button",name="Show all 53 patterns").click()
+                    assert page.locator(".feature-summary").count()==53
+                    page.get_by_role("button",name="Show fewer patterns").click()
                     page.locator(".optional-research > summary").click()
                     assert page.locator(".optional-research[open]").count()==1
                 if route=="network":
                     page.locator(".network-diagram [data-node]").first.wait_for()
                     graph_nodes=page.locator(".network-diagram [data-node]")
                     assert graph_nodes.count()<=8
+                    if width<=700:
+                        assert page.locator(".graph-compact").count()==1
+                        assert page.locator(".graph-scroll").evaluate("(e)=>e.scrollWidth<=e.clientWidth+2")
                     rectangles=page.locator(".network-diagram [data-node] rect").evaluate_all("(els)=>els.map(e=>{const r=e.getBoundingClientRect();return {l:r.left,r:r.right,t:r.top,b:r.bottom}})")
                     for i,a in enumerate(rectangles):
                         for b in rectangles[i+1:]:
