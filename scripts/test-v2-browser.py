@@ -19,25 +19,29 @@ try:
         raise RuntimeError("Local server unavailable")
     with sync_playwright() as pw:
         browser=pw.chromium.launch(headless=True)
-        routes=["overview","atlas","registry","correlation","network","blackfile","intake","conflicts","queue"]
+        routes=["atlas","overview","registry","correlation","network","blackfile","intake","conflicts","queue"]
+        hashes={"atlas":"atlas","overview":"intelligence","registry":"atlas/cases","correlation":"intelligence/patterns","network":"intelligence/connections","blackfile":"blackfile","intake":"intelligence/research/sources","conflicts":"blackfile/conflicts","queue":"intelligence/research/missing"}
         for width,height in [(1440,1000),(390,844),(768,1024)]:
             page=browser.new_page(viewport={"width":width,"height":height},reduced_motion="reduce",device_scale_factor=1)
             errors=[]
             page.on("pageerror",lambda e:errors.append(str(e)))
             base="http://127.0.0.1:8765/v2/index.html#"
+            page.goto(base[:-1],wait_until="domcontentloaded")
+            page.locator("#content[data-view=atlas]").wait_for(timeout=30000)
+            assert page.locator(".mode-nav a").count()==3
+            assert page.locator(".subnav").count()==0
             for route in routes:
-                page.goto(base+route,wait_until="domcontentloaded")
+                page.goto(base+hashes[route],wait_until="domcontentloaded")
                 page.locator("#content[data-view='"+route+"']").wait_for(timeout=30000)
                 page.locator("#status").wait_for(state="hidden")
                 assert page.locator(".mode-nav [aria-current=page]").count()==1,route
-                assert page.locator(".subnav [aria-current=page]").count()==1,route
+                assert page.locator(".mode-nav a").count()==3,route
                 assert page.locator("h1").count()==1,route
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"),(width,route,"horizontal overflow")
                 if route=="overview":
-                    assert page.locator(".signal-strip .metric-cell").count()==8
-                    assert page.locator(".archive-tile").count()==3
+                    assert page.locator(".analysis-choice").count()==2
+                    assert page.locator(".optional-research[open]").count()==0
                     assert page.locator(".hero").count()==0
-                    assert page.locator(".archive-media .media-label").count()==3
                 if route=="atlas":
                     page.locator(".map-workspace[data-integrated=true]").wait_for(timeout=30000)
                     assert page.frame_locator(".atlas-frame").locator("#atlasSvg").count()==1
@@ -48,6 +52,13 @@ try:
                     page.locator(".case").first.click()
                     assert "Nimitz" in page.locator(".detail h2").inner_text()
                     assert page.locator(".detail .evidence-figure figcaption").count()==1
+                    assert page.locator(".verification[open]").count()==0
+                    page.locator(".verification > summary").click()
+                    assert page.locator(".verification[open]").count()==1
+                if route=="correlation":
+                    assert page.locator(".optional-research[open]").count()==0
+                    page.locator(".optional-research > summary").click()
+                    assert page.locator(".optional-research[open]").count()==1
                 if route=="network":
                     page.locator(".network-diagram [data-node]").first.wait_for()
                     graph_nodes=page.locator(".network-diagram [data-node]")
