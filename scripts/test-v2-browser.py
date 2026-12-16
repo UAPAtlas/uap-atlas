@@ -64,7 +64,7 @@ try:
                     page.get_by_role("button",name="Show all 53 patterns").click()
                     assert page.locator(".feature-summary").count()==53
                     page.get_by_role("button",name="Show fewer patterns").click()
-                    page.locator(".optional-research > summary").click()
+                    page.locator(".optional-research > summary").first.click()
                     assert page.locator(".optional-research[open]").count()==1
                 if route=="network":
                     page.locator(".network-diagram [data-node]").first.wait_for()
