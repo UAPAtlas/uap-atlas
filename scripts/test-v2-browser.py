@@ -36,6 +36,11 @@ try:
                 if route=="overview":
                     assert page.locator(".signal-strip .metric-cell").count()==8
                     assert page.locator(".archive-tile").count()==3
+                    assert page.locator(".hero").count()==0
+                    assert page.locator(".archive-media .media-label").count()==3
+                if route=="atlas":
+                    page.locator(".map-workspace[data-integrated=true]").wait_for(timeout=30000)
+                    assert page.frame_locator(".atlas-frame").locator("#atlasSvg").count()==1
                 if route=="registry":
                     page.get_by_placeholder("Case, source ID, place, feature…").fill("BF-2004-NM-01")
                     page.locator(".case").first.wait_for()
@@ -56,14 +61,14 @@ try:
                     assert page.locator(".network-inspector a.action").count()==1
                     assert page.locator("#content[data-view=network]").count()==1
                 if route=="blackfile":
-                    assert page.locator(".question-node").count()==7
+                    assert page.locator(".question-constellation .question-node").count()==7
                     for i in range(7):
                         page.locator(".question-node").nth(i).click()
                         assert page.locator(".question-node[aria-pressed=true]").count()==1
                 if route=="conflicts":
                     assert page.locator(".comparison").count()==2
                 if route=="intake":
-                    assert page.locator("details").count()>=7
+                    assert page.locator(".intake-record").count()==7
                 if width in (1440,390):
                     page.screenshot(path=str(out/f"{width}-{route}.png"),full_page=False,animations="disabled")
             assert not errors,(width,errors)
