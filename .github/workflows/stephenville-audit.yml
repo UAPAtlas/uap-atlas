@@ -5,11 +5,17 @@ on:
     paths:
       - 'scripts/stephenville-audit.py'
       - '.github/workflows/stephenville-audit.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/stephenville-audit.py'
+      - '.github/workflows/stephenville-audit.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   audit:
+    if: github.event_name != 'pull_request' || github.head_ref == 'research/release09-evidence-audit'
     runs-on: ubuntu-24.04
     timeout-minutes: 6
     steps:
