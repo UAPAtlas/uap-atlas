@@ -89,7 +89,7 @@ try:
                 if route=="conflicts":
                     assert page.locator(".comparison").count()==2
                 if route=="intake":
-                    assert page.locator(".intake-record").count()==7
+                    assert page.locator(".intake-record").count()==12
                 if width in (1440,390):
                     page.screenshot(path=str(out/f"{width}-{route}.png"),full_page=False,animations="disabled")
             assert not errors,(width,errors)
