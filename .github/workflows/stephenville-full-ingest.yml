@@ -1,0 +1,31 @@
+name: Stephenville full archive ingestion
+on:
+  push:
+    branches: [research/stephenville-full-ingest]
+    paths:
+      - 'scripts/stephenville-full-ingest.py'
+      - '.github/workflows/stephenville-full-ingest.yml'
+  pull_request:
+    branches: [main, research/release09-evidence-audit]
+    paths:
+      - 'scripts/stephenville-full-ingest.py'
+      - '.github/workflows/stephenville-full-ingest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ingest:
+    if: github.event_name != 'pull_request' || github.head_ref == 'research/stephenville-full-ingest'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all forty source files and produce bounded region extract
+        run: python3 scripts/stephenville-full-ingest.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stephenville-full-ingest
+          path: |
+            stephenville-full-ingest.json
+            stephenville-ftw-qys-region.csv.gz
