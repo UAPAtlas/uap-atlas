@@ -1,0 +1,17 @@
+name: Atlas live endpoint diagnostic
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/test-pages-live.py'
+      - '.github/workflows/pages-live-diagnostic.yml'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect current public endpoints
+        run: python3 scripts/test-pages-live.py
