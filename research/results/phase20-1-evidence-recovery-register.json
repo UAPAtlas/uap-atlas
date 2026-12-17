@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "scope": "Research evidence recovery targets, not admitted case edges",
+  "records": [
+    {
+      "id": "NRO20.1-01",
+      "record": "BYE-1733-62",
+      "date": "1962-07-23",
+      "custodian": "NRO",
+      "locator": "§5 / §8, Figure 1",
+      "url": "https://www.nro.gov/Portals/65/documents/foia/declass/HEXAGON%20Records/6.pdf",
+      "status": "located_text_verified",
+      "limitation": "Need-to-know authority restricted by project and role; no UAP link"
+    },
+    {
+      "id": "NRO20.1-02",
+      "record": "BYE-0029-62",
+      "date": "1962-07-06",
+      "custodian": "White House",
+      "locator": "CIA OSA history printed p47",
+      "url": "https://www.archives.gov/files/declassification/iscap/pdf/2002-0049-doc02.pdf#page=52",
+      "status": "reference_only",
+      "limitation": "President approved PFIAB report; underlying memo not recovered"
+    },
+    {
+      "id": "NRO20.1-03",
+      "record": "Program C organization diagrams",
+      "date": "1962-07-23",
+      "custodian": "NRO / Navy",
+      "locator": "BYE-1733-62 §3(b)",
+      "url": "https://www.nro.gov/Portals/65/documents/foia/declass/HEXAGON%20Records/6.pdf",
+      "status": "recovery_target",
+      "limitation": "Required actual/overt charts; no chart specific to Program C staffing recovered"
+    },
+    {
+      "id": "BG20.1-01",
+      "record": "ADA995489",
+      "date": "1964-10-09 / 1985-09-01",
+      "custodian": "EG&G / DNA",
+      "locator": "Tables 5.7–5.10 pp221–223",
+      "url": "https://storage.ghost.io/c/c0/be/c0be35e5-1c72-42e1-af60-00793bc5b49d/content/files/2025/05/Optical-phenomenology-ADA995489.pdf#page=177",
+      "status": "visually_verified",
+      "limitation": "66 cameras, 59 useful records in 1962, not present-day holdings"
+    },
+    {
+      "id": "BG20.1-02",
+      "record": "95218",
+      "date": "1962-10-26",
+      "custodian": "Aircraft 60376",
+      "locator": "ADA995489 p222",
+      "url": "https://storage.ghost.io/c/c0/be/c0be35e5-1c72-42e1-af60-00793bc5b49d/content/files/2025/05/Optical-phenomenology-ADA995489.pdf#page=178",
+      "status": "film_identifier_verified",
+      "limitation": "Public clip association tentative; original reel unavailable"
+    },
+    {
+      "id": "BG20.1-03",
+      "record": "95226",
+      "date": "1962-10-26",
+      "custodian": "Aircraft 60376",
+      "locator": "ADA995489 p222",
+      "url": "https://storage.ghost.io/c/c0/be/c0be35e5-1c72-42e1-af60-00793bc5b49d/content/files/2025/05/Optical-phenomenology-ADA995489.pdf#page=178",
+      "status": "film_identifier_verified",
+      "limitation": "Public clip association tentative; original reel unavailable"
+    },
+    {
+      "id": "BG20.1-04",
+      "record": "95318",
+      "date": "1962-10-26",
+      "custodian": "Johnston Island",
+      "locator": "ADA995489 p223",
+      "url": "https://storage.ghost.io/c/c0/be/c0be35e5-1c72-42e1-af60-00793bc5b49d/content/files/2025/05/Optical-phenomenology-ADA995489.pdf#page=179",
+      "status": "film_identifier_verified",
+      "limitation": "White triangle movie hypothesis not confirmed"
+    },
+    {
+      "id": "BG20.1-05",
+      "record": "95120",
+      "date": "1962-10-26",
+      "custodian": "Aircraft 53120",
+      "locator": "ADA995489 p221",
+      "url": "https://storage.ghost.io/c/c0/be/c0be35e5-1c72-42e1-af60-00793bc5b49d/content/files/2025/05/Optical-phenomenology-ADA995489.pdf#page=177",
+      "status": "film_identifier_verified",
+      "limitation": "Alternative comparison reel"
+    },
+    {
+      "id": "BG20.1-06",
+      "record": "0800062 / 0800063 / 0800065",
+      "date": "1962",
+      "custodian": "NNSS archive",
+      "locator": "Film catalogue pp67–71",
+      "url": "https://nnss.gov/wp-content/uploads/NTA-Video-Catalog.pdf",
+      "status": "catalogue_text_verified",
+      "limitation": "Sanitized compilation labels not film-specific masking"
+    },
+    {
+      "id": "AEC20.1-01",
+      "record": "Gise deputy manager appointment",
+      "date": "1961-04-01",
+      "custodian": "AEC ALO",
+      "locator": "Sandia Lab News 17 Feb 1961 p1",
+      "url": "https://planet4589.org/space/archive/MartinPfeiffer/SandiaNews51-84/C0271_Lab_News_02-17-61.pdf",
+      "status": "located_text_verified",
+      "limitation": "Deputy, not manager in 1962"
+    },
+    {
+      "id": "AEC20.1-02",
+      "record": "Gise succession announcement",
+      "date": "1964-06-19",
+      "custodian": "AEC ALO",
+      "locator": "Sandia Lab News p2",
+      "url": "https://planet4589.org/space/archive/MartinPfeiffer/SandiaNews51-84/C0358_Lab_News_06-19-64.pdf",
+      "status": "located_text_verified",
+      "limitation": "Hertford retires July31"
+    },
+    {
+      "id": "AEC20.1-03",
+      "record": "§1.206 ALO authority",
+      "date": "1962-11-03",
+      "custodian": "AEC",
+      "locator": "Federal Register pp10749–50",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1962-11-03/pdf/FR-1962-11-03.pdf#page=19",
+      "status": "located_text_verified",
+      "limitation": "Conventional nuclear functions; no anomaly-specific authority"
+    },
+    {
+      "id": "JFK20.1-01",
+      "record": "Presidential daily diary",
+      "date": "1962-12-07",
+      "custodian": "Executive Office",
+      "locator": "December1962 PDF p20",
+      "url": "https://s3.amazonaws.com/web.prp.recordings/jfk/dailydiaries/JFKL-POF-DailyDiary-1962-12.pdf#page=20",
+      "status": "located_text_verified",
+      "limitation": "Project Rover classified briefing; no Bluegill purpose established"
+    }
+  ]
+}
