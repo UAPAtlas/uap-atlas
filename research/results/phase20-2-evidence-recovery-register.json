@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "scope": "Research leads, not case registry",
+  "records": [
+    {
+      "id": "BG20.2-01",
+      "record": "MDR 2024-0001",
+      "date": "2024-06-28",
+      "custodian": "DOE Office of Classification",
+      "locator": "Cruickshank paper attachments 1–2",
+      "url": "https://storage.ghost.io/c/c0/be/c0be35e5-1c72-42e1-af60-00793bc5b49d/content/files/2025/03/Cruickshank-Supporting-Evidence-paper--2024-.pdf#page=12",
+      "status": "third_party_reproduction_text_reviewed",
+      "limitation": "No matching footage located, not proof of lost film"
+    },
+    {
+      "id": "ONI20.2-01",
+      "record": "HOLD indoctrination statement",
+      "date": "circa 1961",
+      "custodian": "ONI",
+      "locator": "NRO Program C history pp76–77",
+      "url": "https://www.nro.gov/Portals/135/documents/foia/docs/U.S.%20Navy-NRO%20Program%20C%20Electronic%20Intelligence%20Satellites%20%281958-1977%29.pdf",
+      "status": "official_history_text_reviewed",
+      "limitation": "Presidential delegation for satellite project only; underlying order unrecovered"
+    },
+    {
+      "id": "ONI20.2-02",
+      "record": "Lowrance to Charyk letter",
+      "date": "1962-09-10",
+      "custodian": "ONI / NRO",
+      "locator": "NRO Program C history pp92–93",
+      "url": "https://www.nro.gov/Portals/135/documents/foia/docs/U.S.%20Navy-NRO%20Program%20C%20Electronic%20Intelligence%20Satellites%20%281958-1977%29.pdf#page=103",
+      "status": "reference_only",
+      "limitation": "Original organizational letter not recovered"
+    },
+    {
+      "id": "ONI20.2-03",
+      "record": "C05027276 POPPY briefing",
+      "date": "1968-12-05",
+      "custodian": "NRO",
+      "locator": "slides 1–6",
+      "url": "https://www.nro.gov/Portals/135/documents/foia/declass/Poppy/SC-2018-00012-C05027276.pdf",
+      "status": "primary_text_reviewed",
+      "limitation": "EARPOP/BYEMAN; satellite intelligence not UAP"
+    },
+    {
+      "id": "ONI20.2-04",
+      "record": "C05027357 organization enclosure",
+      "date": "1968-09-04",
+      "custodian": "NRO / Navy",
+      "locator": "BYE-64662-68 enclosure 1",
+      "url": "https://www.nro.gov/Portals/135/documents/foia/declass/Poppy/SC-2017-00010_C05027357.pdf",
+      "status": "reference_only",
+      "limitation": "Enclosure not independently inspected"
+    },
+    {
+      "id": "MAL20.2-01",
+      "record": "FBI DOCID34687837",
+      "date": "1970-03-11",
+      "custodian": "FBI",
+      "locator": "Clearances section",
+      "url": "https://douglasjohnson.ghost.io/content/files/2025/05/Malmgren-FBI-declassified-5-9-25-33-pages-DOCID-34687837-REDACTED-SSN-and-searchable.pdf",
+      "status": "third_party_primary_scan_text_reviewed",
+      "limitation": "Navy TS July 1962; does not establish Q or UAP access"
+    },
+    {
+      "id": "MAL20.2-02",
+      "record": "NNSA NA-70 clearance search",
+      "date": "2026-08-19",
+      "custodian": "NNSA",
+      "locator": "Quoted response in Johnson update",
+      "url": "https://douglasjohnson.ghost.io/harald-malmgren-history-vs-fantasy/",
+      "status": "reported_agency_response",
+      "limitation": "No Q records found; original response not independently authenticated"
+    },
+    {
+      "id": "MAL20.2-03",
+      "record": "Bissell calendars box 1",
+      "date": "1962–1964",
+      "custodian": "Eisenhower Library",
+      "locator": "Calendar series finding aid p1",
+      "url": "https://www.eisenhowerlibrary.gov/sites/default/files/finding-aids/pdf/bissell-richard-m-jr-papers/calendar-series.pdf",
+      "status": "finding_aid_visually_verified",
+      "limitation": "Six calendars identified; entries not recovered"
+    },
+    {
+      "id": "MAL20.2-04",
+      "record": "Bissell correspondence series",
+      "date": "1962–1964 target",
+      "custodian": "Eisenhower Library",
+      "locator": "Reading and personal chronological files",
+      "url": "https://www.eisenhowerlibrary.gov/sites/default/files/finding-aids/pdf/bissell-richard-m-jr-papers/correspondence-series.pdf",
+      "status": "finding_aid_text_reviewed",
+      "limitation": "Individual correspondence not retrieved"
+    }
+  ]
+}
