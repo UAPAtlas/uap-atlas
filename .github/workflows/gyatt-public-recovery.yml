@@ -1,0 +1,22 @@
+name: Gyatt public archive recovery
+on:
+  push:
+    branches: [research/gyatt-evidence-recovery]
+    paths:
+      - 'scripts/gyatt-public-recovery.py'
+      - '.github/workflows/gyatt-public-recovery.yml'
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/gyatt-public-recovery.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gyatt-public-recovery
+          path: gyatt-recovery/
+          retention-days: 30
