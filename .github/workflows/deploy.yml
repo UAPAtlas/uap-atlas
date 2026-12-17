@@ -122,4 +122,11 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v5
         with:
-          timeout: 1200000
+          timeout: 600000
+      - name: Verify published production endpoints
+        run: python3 scripts/test-pages-live.py --revision 2.3.2 --attempts 6
+      - name: Verify published V2 browser startup
+        run: |
+          python3 -m pip install --disable-pip-version-check playwright==1.58.0
+          python3 -m playwright install --with-deps chromium
+          python3 scripts/test-v2-live-browser.py
