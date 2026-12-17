@@ -1,0 +1,22 @@
+name: Stephenville targeted sounding recovery
+on:
+  push:
+    branches: [research/stephenville-full-ingest]
+    paths:
+      - 'scripts/stephenville-targeted-soundings.py'
+      - '.github/workflows/stephenville-targeted-soundings.yml'
+permissions:
+  contents: read
+jobs:
+  retrieve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/stephenville-targeted-soundings.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stephenville-targeted-soundings
+          path: phase17-soundings/
+          retention-days: 30
