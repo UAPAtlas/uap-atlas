@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "scope": "Institutional research seed; no shared UAP program inferred; not admitted case edges",
+  "relationships": [
+    {
+      "id": "ONI20-01",
+      "from": "ONI",
+      "to": "OCNO",
+      "relationship": "historical_administrative_placement",
+      "date": "1915",
+      "source": "https://www.archives.gov/research/guide-fed-records/groups/038.html",
+      "locator": "38.4",
+      "evidence_status": "documented",
+      "limitation": "Not a UAP mandate"
+    },
+    {
+      "id": "ONI20-02",
+      "from": "Military departments",
+      "to": "Technical intelligence",
+      "relationship": "primary_production_responsibility",
+      "date": "1952-08-14",
+      "source": "https://history.state.gov/historicaldocuments/frus1950-55Intel/d126",
+      "locator": "DCID 3/4 §2",
+      "evidence_status": "documented",
+      "limitation": "General weapons intelligence"
+    },
+    {
+      "id": "ONI20-03",
+      "from": "Navy",
+      "to": "Scientific Estimates Committee",
+      "relationship": "represented_on",
+      "date": "1952-08-14",
+      "source": "https://history.state.gov/historicaldocuments/frus1950-55Intel/d126",
+      "locator": "DCID 3/4 §2(c)",
+      "evidence_status": "documented",
+      "limitation": "General science intelligence"
+    },
+    {
+      "id": "ONI20-04",
+      "from": "AEC",
+      "to": "Scientific Estimates Committee",
+      "relationship": "represented_on",
+      "date": "1952-08-14",
+      "source": "https://history.state.gov/historicaldocuments/frus1950-55Intel/d126",
+      "locator": "DCID 3/4 §2(c)",
+      "evidence_status": "documented",
+      "limitation": "General science intelligence"
+    },
+    {
+      "id": "ONI20-05",
+      "from": "DIA",
+      "to": "Military service intelligence functions",
+      "relationship": "phased_integration",
+      "date": "1961-08-01",
+      "source": "https://history.state.gov/historicaldocuments/frus1961-63v25/d92",
+      "locator": "DIA activation plan",
+      "evidence_status": "documented",
+      "limitation": "Not all service functions transferred"
+    },
+    {
+      "id": "ONI20-06",
+      "from": "Director of Naval Intelligence",
+      "to": "NRO Program C",
+      "relationship": "program_direction",
+      "date": "1962-07-23",
+      "source": "https://www.nro.gov/Portals/135/documents/foia/declass/Poppy/SC-2018-00009_C05027306.pdf#page=25",
+      "locator": "C05027306 PDF pp25-26",
+      "evidence_status": "documented_text_only",
+      "limitation": "Reconnaissance, not UAP"
+    },
+    {
+      "id": "ONI20-07",
+      "from": "Vernon L Lowrance",
+      "to": "NRO Program C",
+      "relationship": "director",
+      "date": "1962-07-23/1963-06-19",
+      "source": "https://www.nro.gov/Portals/135/documents/history/csnr/leaders/Leaders_of_NRO_Vol_I_July_2019_web.pdf#page=95",
+      "locator": "NRO biography",
+      "evidence_status": "documented_text_only",
+      "limitation": "No UAP role established"
+    },
+    {
+      "id": "ONI20-08",
+      "from": "Rufus L Taylor",
+      "to": "NRO Program C",
+      "relationship": "director",
+      "date": "1963-06-19/1966-06-14",
+      "source": "https://www.nro.gov/Portals/135/documents/history/csnr/leaders/Leaders_of_NRO_Vol_I_July_2019_web.pdf#page=139",
+      "locator": "NRO biography",
+      "evidence_status": "documented_text_only",
+      "limitation": "No UAP role established"
+    },
+    {
+      "id": "ONI20-09",
+      "from": "NRO Program C",
+      "to": "BYEMAN EARPOP",
+      "relationship": "security_compartment",
+      "date": "1962-12",
+      "source": "https://www.nro.gov/Portals/135/documents/foia/declass/Poppy/SC-2018-00009_C05027306.pdf#page=25",
+      "locator": "C05027306 PDF pp25-26",
+      "evidence_status": "documented_text_only",
+      "limitation": "Distinct from OXCART"
+    },
+    {
+      "id": "ONI20-10",
+      "from": "USIB",
+      "to": "Military intelligence chiefs",
+      "relationship": "membership_restructured",
+      "date": "1964-03-04",
+      "source": "https://history.state.gov/historicaldocuments/frus1964-68v33/d196",
+      "locator": "USIB-D-1.1/1",
+      "evidence_status": "documented",
+      "limitation": "Observers and dissent retained"
+    },
+    {
+      "id": "ONI20-11",
+      "from": "Navy",
+      "to": "CIA OSA",
+      "relationship": "evidence_transfer",
+      "date": "1965-02-01",
+      "source": "https://ufo-analysis.rittmuller.com/files/cia-uap-d022-unidentified-flying-object-reported-near-puerto-rico-1965/",
+      "locator": "D022 p6 BYE 2081-65",
+      "evidence_status": "documented_transcription",
+      "limitation": "Original film return not confirmed"
+    },
+    {
+      "id": "ONI20-12",
+      "from": "ONI",
+      "to": "CIA OSA",
+      "relationship": "reported_aircraft_identification_discussion",
+      "date": "1965-02-01",
+      "source": "https://ufo-analysis.rittmuller.com/files/cia-uap-d022-unidentified-flying-object-reported-near-puerto-rico-1965/",
+      "locator": "D022 p6",
+      "evidence_status": "documented_transcription",
+      "limitation": "CIA's account, no specific ONI office named"
+    },
+    {
+      "id": "ONI20-13",
+      "from": "CIA OSA",
+      "to": "BYEMAN OXCART",
+      "relationship": "security_marking",
+      "date": "1965-02-01",
+      "source": "https://declassifieduap.org/r/cia-uap-d022-unidentified-flying-object-reported-near-puerto-rico-1965/p/5",
+      "locator": "D022 p5-6",
+      "evidence_status": "documented_transcription",
+      "limitation": "Not Program C"
+    },
+    {
+      "id": "ONI20-14",
+      "from": "JAEIC/GMAIC/NPIC",
+      "to": "President Kennedy",
+      "relationship": "joint_intelligence_briefing",
+      "date": "1962-10-19",
+      "source": "https://history.state.gov/historicaldocuments/frus1961-63v11/d34",
+      "locator": "SC 09538-62",
+      "evidence_status": "documented",
+      "limitation": "Cuban missile crisis, not Bluegill"
+    },
+    {
+      "id": "ONI20-15",
+      "from": "Naval Intelligence",
+      "to": "Bluegill anomalous information",
+      "relationship": "alleged_access_control",
+      "date": "1962",
+      "source": "https://www.youtube.com/watch?v=09KP8XVf5nY",
+      "locator": "User supplied excerpt 20:19-21:07; offset not full video",
+      "evidence_status": "testimony",
+      "limitation": "No independent corroboration"
+    },
+    {
+      "id": "ONI20-16",
+      "from": "Naval Intelligence",
+      "to": "Presidential UAP access",
+      "relationship": "hypothesized_veto",
+      "date": "unknown",
+      "source": "",
+      "locator": "Research question",
+      "evidence_status": "unestablished",
+      "limitation": "No source establishing veto"
+    }
+  ]
+}
